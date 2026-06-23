@@ -1,22 +1,5 @@
-Key Dependencies
-scikit-learn:	Machine learning algorithms & utilities
-numpy:	Numerical computing
-pandas:	Data manipulation & analysis
-matplotlib:	Data visualization
-seaborn:	Statistical visualization
+Repositori ini berisi kode sumber dan contoh praktis dari buku "scikit-learn Cookbook, Third Edition" karya John Sukup, yang menyajikan lebih dari 80 resep machine learning menggunakan Python dan scikit-learn v1.5. Materi di dalamnya dirancang untuk membantu ilmuwan data dan pengembang perangkat lunak dalam mengimplementasikan teknik ML tingkat lanjut, mulai dari pemahaman dasar API hingga pengoptimalan model di lingkungan produksi.
 
-scikit-learn-cookbook/
-├── 01. API Elements of scikit-learn/
-├── 02. Data Preprocessing/
-├── 03. Dimensionality Reduction/
-├── 04. Models with Distance Metrics and Nearest Neighbors/
-├── 05. Linear Models and Regularization/
-├── 06. Advanced Logistic Regression/
-├── 07. Support Vector Machines and Kernel Methods/
-├── 08. Tree-Based Algorithms and Ensemble Methods/
-├── 09. Text Processing and Multiclass Classification/
-├── 10. Clustering Techniques/
-├── 11. Novelty and Outlier Detection/
-├── 12. Cross-Validation and Model Evaluation/
-├── 13. Deploying Models in Production/
-└── README.md
+Isi dari repositori ini mencakup seluruh siklus hidup pengembangan machine learning, termasuk prapemrosesan data, rekayasa fitur, dan teknik pengurangan dimensi seperti PCA dan t-SNE. Selain itu, tersedia resep untuk berbagai algoritma populer seperti K-Nearest Neighbors (KNN), model linear dengan regularisasi (Ridge, Lasso, ElasticNet), Support Vector Machines (SVM), serta metode ensemble seperti Random Forest dan Gradient Boosting. Topik khusus lainnya meliputi pemrosesan teks (NLP), teknik clustering, deteksi anomali (outlier), validasi silang, hingga strategi deployment model menggunakan prinsip MLOps.
+
+Untuk menjalankan resep-resep ini, Anda memerlukan Python >=3.9.x, scikit-learn >=1.5, dan Git >=2.46.x. Pengguna disarankan untuk membuat lingkungan virtual Python untuk mengisolasi dependensi dan menginstal pustaka yang diperlukan melalui file requirements.txt yang tersedia dengan menjalankan perintah pip install -r requirements.txt. Dokumentasi dan file kode lengkap dapat diakses melalui repositori resmi Packt Publishing di platform GitHub.
